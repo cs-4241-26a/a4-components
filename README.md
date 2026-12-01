@@ -1,33 +1,5 @@
-Assignment 4 - Components
-===
+## Assignment 4 - Components
+Jonathan Tran
 
-Due: September 25th, by 1:59 PM.
-
-For this assignment you will re-implement the client side portion of *either* A2 or A3 using either React or Svelte components. If you choose A3 you only need to use components for the data display / updating; you can leave your login UI as is.
-
-[Svelte Tutorial](https://github.com/cs-4241-26a/cs-4241-26a.github.io/blob/main/using.svelte.md)  
-[React Tutorial](https://github.com/cs-4241-26a/cs-4241-26a.github.io/blob/main/using.react.md)  
-
-This project can be implemented on any hosting service (Glitch, DigitalOcean, Heroku etc.), however, you must include all files in your GitHub repo so that the course staff can view them.
-
-Deliverables
----
-
-Do the following to complete this assignment:
-
-1. Implement your project with the above requirements.
-3. Test your project to make sure that when someone goes to your main page on Render/Heroku/etc., it displays correctly.
-4. Ensure that your project has the proper naming scheme `a4-firstname-lastname` so we can find it.
-5. Fork this repository and modify the README to the specifications below. Be sure to add *all* project files.
-6. Create and submit a Pull Request to the original repo. Name the pull request using the following template: `a4-firstname-lastname`.
-
-Sample Readme (delete the above when you're ready to submit, and modify the below so with your links and descriptions)
----
-
-## Your Web Application Title
-
-your hosting link e.g. http://a4-charlieroberts.me
-
-Include a very brief summary of your project here and what you changed / added to assignment #3. Briefly (3–4 sentences) answer the following question: did the new technology improve or hinder the development experience?
-
-Unlike previous assignments, this assignment will be solely graded on whether or not you successfully complete it. Partial credit will be generously given.
+## Your Web Application
+This project is a version of the original task manager, now using React for the client side. The implementation of React doesn't change anything on the task manager in terms of functionality and human input, so it is still as easy to use as the original version of the manager. The only differences visually is that there is no placeholder on the task priority field (defaults to medium priority), the success message when adding a task doesn't disappear until a page refresh, and the footer on both pages are the same (in the original manager, the footers were different on each page). On the testing side, using React allowed for easier preview of the application, since updates to any of the application files are shown on the client in real time, instead of waiting for a refresh of the page. The development is slightly more confusing to keep track of, however. The form to submit a task is split into three different files, compared to being directly part of the HTML file for the home page of the original manager. On the other hand, since each part of the task form (and the table for all tasks) are separate, this makes it easier to modify an individual part of the form system without accidentally modifying other parts if unwanted.
